@@ -1,0 +1,275 @@
+<html>
+<head>
+  <title>Yonder</title>
+
+  <style>
+
+@font-face {
+  font-family: "HomeVideo";
+  src: url("HomeVideo-Regular.ttf");
+}
+    
+    body {
+      background-color: #1e1e1e;
+      color: #d4d4d4;
+      font-family: "HomeVideo", monospace;
+      padding: 40px;
+      max-width: 700px;
+      margin: 0 auto;
+      box-sizing: border-box;
+      overflow-x: hidden;
+      text-shadow: 0 0 8px rgba(255, 255, 255, 0.4);
+    }
+    a {
+      color: #00e5ff;
+    }
+    hr {
+      border-color: #444;
+    }
+
+    .logo-ascii {
+      font-family: Consolas, monospace;
+      color: #d4d4d4;
+      font-size: 12px;
+      line-height: 1.1;
+      white-space: pre;
+      margin-bottom: 60px;
+      animation: pulse-glow 2.5s ease-in-out infinite;
+      margin-left: 40px;    
+    }
+
+    @keyframes pulse-glow {
+      0%, 100% {
+        text-shadow: 0 0 4px #d4d4d4;
+      }
+      50% {
+        text-shadow: 0 0 16px #d4d4d4, 0 0 24px #d4d4d4;
+      }
+    }
+
+    @keyframes pulse-glow-green {
+      0%, 100% {
+        text-shadow: 0 0 4px #00e5ff;
+      }
+      50% {
+        text-shadow: 0 0 16px #00e5ff, 0 0 24px #00e5ff;
+      }
+    }
+
+    /* ============================================= 
+       RIGA DI UN GIOCO: immagine quadrata a sinistra,
+       testo a destra. "align-items: flex-start" tiene
+       l'immagine allineata in alto rispetto al testo.
+       ============================================= */
+    .game-row {
+      display: flex;
+      align-items: flex-start;
+      gap: 24px;
+      margin-bottom: 10px;
+    }
+    .game-row img {
+      width: 120px;
+      height: 120px;
+      object-fit: cover;
+      flex-shrink: 0;      /* impedisce all'immagine di rimpicciolirsi */
+      border: 1px solid #444;
+      box-shadow: 0 0 3px rgba(255, 255, 255, 0.3);
+    }
+    .game-row .game-text {
+      flex: 1;              /* il testo occupa tutto lo spazio rimanente */
+    }
+  </style>
+</head>
+
+<body>
+
+<pre class="logo-ascii">
+                                       ##                                       
+                                     ######                                    
+                                   ##########                                  
+                                 ##############                                
+                               ######### ########                              
+                             ##########  ##########                            
+                           ############  ############                          
+                         ##############  ##############                       
+                       ################  ################                     
+                     #################    #################                   
+                    #########                      #########                  
+                     #################   #################                    
+                        ###############  ###############                      
+                          #############  #############                        
+                            ###########  ###########                          
+                              #########  #########                            
+                                ####### ########                              
+                                  ############                                
+                                    ########                                    
+                                      ####                                     
+
+                ###  ### ###### ###  ### ######  ##### #####                   
+                 ###### ###  ## #### ### ##  ##  ##    ## ###                  
+                  ####  ###  ## ######## ##  ### ####  ######                  
+                   ##   ###  ## ######## ##  ### ##    ######                  
+                   ##   ####### ### #### ######  ###   ##  ##                  
+                   ##     ####   ##  ### #####   ##### ##  ##                  
+</pre>
+
+<p style="margin-left: 180px; color: #d4d4d4; animation: pulse-glow 2.5s ease-in-out infinite;">
+  Videogames since 1813.
+</p>
+
+<br><br>
+
+<hr style="border: none; border-top: 2px dashed #d4d4d4; margin: 30px 0; box-shadow: 0 0 6px rgba(255, 255, 255, 0.8);">
+
+<!-- ============ CARACOLES ============ -->
+<div class="game-row">
+  <img src="Caracoles_Artwork_500x500.png" alt="Caracoles">
+  <div class="game-text">
+    <b style="font-size: 20px;"># Caracoles</b><br><br>
+    Simply the slowest game ever. Up to 100 players locally and online. Art by Luciop, music by Dokaka, sound design from the devs' voices.
+    <br><br>
+    <a href="https://youtu.be/bWJYWbZkjGA" target="_blank">Trailer</a>
+    <br><br>
+    <a href="https://store.steampowered.com/app/2412180/Caracoles/" target="_blank" rel="noopener" style="text-decoration: none;">
+    <pre class="logo-ascii" style="font-size: 10px; margin-bottom: 0; color: #00e5ff; animation: pulse-glow-green 2.5s ease-in-out infinite;">
+__      _____ ___ _  _ _    ___ ___ _____    ___  _  _   ___ _____ ___   _   __  __ 
+\ \    / /_ _/ __| || | |  |_ _/ __|_   _|  / _ \| \| | / __|_   _| __| /_\ |  \/  |
+ \ \/\/ / | |\__ \ __ | |__ | |\__ \ | |   | (_) | .` | \__ \ | | | _| / _ \| |\/| |
+  \_/\_/ |___|___/_||_|____|___|___/ |_|    \___/|_|\_| |___/ |_| |___/_/ \_\_|  |_|
+    </pre>
+    </a>
+  </div>
+</div>
+
+<hr style="border: none; border-top: 2px dashed #d4d4d4; margin: 30px 0; box-shadow: 0 0 6px rgba(255, 255, 255, 0.8);">
+
+<!-- ============ HELL IS OTHERS ============ -->
+<div class="game-row">
+  <img src="hell-is-others-pc_4sr4.jpg" alt="Hell is Others">
+  <div class="game-text">
+    <b style="font-size: 20px;"># Hell is Others</b><br><br>
+    An existential extraction shooter.
+    <br><br>
+    <a href="https://store.steampowered.com/app/964440/Hell_is_Others/" target="_blank">Steam</a><br><br>
+    <a href="https://youtu.be/zeLC-PTLQos?si=vGX6CtPdvbpyRKRn" target="_blank">Trailer</a>
+  </div>
+</div>
+
+<hr style="border: none; border-top: 2px dashed #d4d4d4; margin: 30px 0; box-shadow: 0 0 6px rgba(255, 255, 255, 0.8);">
+
+<!-- ============ MAHMOOD: KOBRA ============ -->
+<!-- Sostituisci placeholder-mahmood-kobra.jpg, il link Steam e la descrizione con quelli veri -->
+<div class="game-row">
+  <img src="Android_1920x1080_3.avif" alt="Mahmood: Kobra">
+  <div class="game-text">
+    <b style="font-size: 20px;"># Mahmood: Kobra</b><br><br>
+    Descrizione da completare.
+    <br><br>
+    <a href="LINK-STEAM-MAHMOOD-KOBRA" target="_blank">Steam</a><br><br>
+    <a href="https://youtu.be/jTtSVLlV5MM?si=i_gWWkxCE-3Ohlf4" target="_blank">Trailer</a>
+  </div>
+</div>
+
+<hr style="border: none; border-top: 2px dashed #d4d4d4; margin: 30px 0; box-shadow: 0 0 6px rgba(255, 255, 255, 0.8);">
+
+<!-- ============ PSICOLOGHI: ESCAPE FROM TODAY ============ -->
+<!-- Sostituisci placeholder-psicologhi.jpg, il link Steam e la descrizione con quelli veri -->
+<div class="game-row">
+  <img src="HPqsjY.png" alt="Psicologhi: Escape From Today">
+  <div class="game-text">
+    <b style="font-size: 20px;"># Psicologhi: Escape From Today</b><br><br>
+    Descrizione da completare.
+    <br><br>
+    <a href="LINK-STEAM-PSICOLOGHI" target="_blank">Steam</a><br><br>
+    <a href="https://youtu.be/aNyeeXKchFk?si=WBwGwS99J3tDaKoY" target="_blank">Trailer</a>
+  </div>
+</div>
+
+<hr style="border: none; border-top: 2px dashed #d4d4d4; margin: 30px 0; box-shadow: 0 0 6px rgba(255, 255, 255, 0.8);">
+
+<!-- ============ CIRCLE OF SUMO: ONLINE RUMBLE ============ -->
+<div class="game-row">
+  <img src="page_bg_raw.jpg" alt="Circle of Sumo: Online Rumble!">
+  <div class="game-text">
+    <b style="font-size: 20px;"># Circle of Sumo: Online Rumble!</b><br><br>
+    Online multiplayer sumo battles in unlikely arenas.
+    <br><br>
+    <a href="https://store.steampowered.com/app/1181790/Circle_of_Sumo_Online_Rumble/" target="_blank">Steam</a><br><br>
+    <a href="https://youtu.be/z2a9ivYcQzI?si=nYKt9Z_c1i9tlHii" target="_blank">Trailer</a>
+  </div>
+</div>
+
+<hr style="border: none; border-top: 2px dashed #d4d4d4; margin: 30px 0; box-shadow: 0 0 6px rgba(255, 255, 255, 0.8);">
+
+<!-- ============ CIRCLE OF SUMO ============ -->
+<div class="game-row">
+  <img src="capsule_616x353.jpg" alt="Circle of Sumo">
+  <div class="game-text">
+    <b style="font-size: 20px;"># Circle of Sumo</b><br><br>
+    Local multiplayer sumo battles in unlikely arenas.
+    <br><br>
+    <a href="https://store.steampowered.com/app/961850/Circle_of_Sumo/" target="_blank">Steam</a><br><br>
+    <a href="https://youtu.be/574mqps6TNU?si=cKik11Jwi-RkGhTM" target="_blank">Trailer</a>
+  </div>
+</div>
+
+<hr style="border: none; border-top: 2px dashed #d4d4d4; margin: 30px 0; box-shadow: 0 0 6px rgba(255, 255, 255, 0.8);">
+
+<!-- ============ RED ROPE ============ -->
+<!-- Sostituisci "artworks-000246813236-ahi0dk-t500x500.jpg" col nome del file immagine vero,
+     messo nella stessa cartella del sito -->
+<div class="game-row">
+  <img src="artworks-000246813236-ahi0dk-t500x500.jpg" alt="Red Rope: Don't Fall Behind">
+  <div class="game-text">
+    <b style="font-size: 20px;"># Red Rope: Don't Fall Behind</b><br><br>
+    A deep, puzzle-filled, horror test of love for 2 players.
+    <br><br>
+    <a href="https://store.steampowered.com/app/381880/Red_Rope_Dont_Fall_Behind/" target="_blank">Steam</a><br><br>
+    <a href="https://www.youtube.com/watch?v=6vuxU3PB8ps" target="_blank">Trailer</a>
+  </div>
+</div>
+
+<hr style="border: none; border-top: 2px dashed 
+#d4d4d4; margin: 30px 0; box-shadow: 0 0 6px rgba(255, 255, 255, 0.8);">
+
+<h2>Contatti</h2>
+
+<p>
+  Email: <a href="mailto:info@fromyonder.net">info@fromyonder.net</a>
+</p>
+
+<p>
+  <a href="https://www.instagram.com/fromyonder/">Instagram</a><br>
+</p>
+
+<hr>
+
+<p>
+  <i>Yonder — Rednoy S.r.l. IT 16373631007</i>
+</p>
+
+<canvas id="noise" style="position: fixed; top: 0; left: 0; width: 100%; height: 100%; pointer-events: none; opacity: 0.05; z-index: 9999; mix-blend-mode: overlay;"></canvas>
+
+<script>
+  const canvas = document.getElementById('noise');
+  const ctx = canvas.getContext('2d');
+  canvas.width = 100;
+  canvas.height = 100;
+
+  function drawNoise() {
+    const imageData = ctx.createImageData(100, 100);
+    for (let i = 0; i < imageData.data.length; i += 4) {
+      const v = Math.random() * 255;
+      imageData.data[i] = v;
+      imageData.data[i + 1] = v;
+      imageData.data[i + 2] = v;
+      imageData.data[i + 3] = 255;
+    }
+    ctx.putImageData(imageData, 0, 0);
+  }
+
+  setInterval(drawNoise, 60);
+</script>
+
+</body>
+</html>
